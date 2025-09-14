@@ -1,0 +1,33 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.form-control{
+    margin-bottom: 10px;
+    background-color: black;
+    color: white;
+}
+.form-control:focus{
+    background-color: black;
+    color: white;
+}
+button{
+    margin-bottom: 10px;
+}
+input::placeholder{
+    color: rgba(255, 255, 255, 0.256) !important;
+}
+input:-webkit-autofill {
+    -webkit-box-shadow: 0 0 0px 1000px background-color inset !important;
+    -webkit-text-fill-color: white !important;
+    transition: background-color 5000s ease-in-out 0s !important;
+}
+.swal2-confirm{
+    border: none;
+    outline: none;
+    background-color: #b02a37;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+}
